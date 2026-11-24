@@ -51,7 +51,7 @@ Commercial development has largely been on proprietary codebases. These reposito
 
 ## Let's connect
 
-I'm interested in **senior C++ engineering roles in Poland**, particularly Embedded Linux, Qt/HMI, SIP/VoIP, and systems engineering. I previously worked in Warsaw at EPAM Systems Poland and am preparing to return.
+I'm based in Warsaw and interested in **senior C++ engineering roles in Poland**, particularly Embedded Linux, Qt/HMI, SIP/VoIP, and systems engineering. I previously worked here at EPAM Systems Poland.
 
 **Languages:** English B2 · Polish A2 · Swedish A2 · Russian and Belarusian (native)
 

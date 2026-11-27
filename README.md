@@ -30,7 +30,7 @@ I particularly enjoy debugging problems that cross boundaries: a UI symptom migh
 | **SIP reliability** | Implemented registration watchdog and primary/backup server failover/failback behavior in a customized Linphone SDK, then integrated it with application state, diagnostics, and provisioning. |
 | **Device provisioning** | Extended a C#/WinForms provisioning application and migrated it from .NET Framework 4.8 to .NET 8; worked on discovery, configuration generation, and DHCP/TFTP workflows. |
 | **Production backends · 2021–2024** | Worked on C++17 industrial-data processing and on a mature C89 library platform, investigating issues across C, Java, Scala, SQL databases, and Linux/AWS environments. |
-| **Imaging and R&D · 2012–2020** | Developed MATLAB algorithms for satellite image stitching and compression, resolution assessment, and UAV image processing under hardware and imaging constraints. |
+| **Imaging and R&D · 2012–2020** | Developed MATLAB imaging algorithms and automated sharp-edge resolution assessment; jointly verified Verilog implementations with their developer, modelled constellation coverage in STK, and supported calibration and flight tests. |
 
 **Beyond the code:** since October 2025, I've also taken on People Lead responsibilities for a small engineering group (growing from four to six engineers): technical guidance, 1:1s, onboarding, development planning, and hiring support, while remaining primarily hands-on.
 

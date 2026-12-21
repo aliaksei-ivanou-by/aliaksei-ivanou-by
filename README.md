@@ -45,9 +45,9 @@ I particularly enjoy debugging problems that cross boundaries: a UI symptom migh
 
 Commercial development has largely been on proprietary codebases. These repositories contain independent projects and learning materials:
 
-- **[Home Accounting](https://github.com/aliaksei-ivanou-by/Home_Accounting)** — a C++20 desktop application built with FLTK and SQLite for personal finance tracking and analysis.
-- **[Stroustrup Programming](https://github.com/aliaksei-ivanou-by/Stroustrup_Programming)** — C++ practice and exercises based on *Programming: Principles and Practice Using C++*.
-- **[AI for Developers](https://github.com/aliaksei-ivanou-by/Course_AI_for_developers)** — structured notes and practical materials for AI-assisted software development.
+- **[Home Accounting](https://github.com/aliaksei-ivanou-by/home-accounting)** — a C++20 desktop application built with FLTK and SQLite for personal finance tracking and analysis.
+- **[Stroustrup Programming](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises)** — C++ practice and exercises based on *Programming: Principles and Practice Using C++*.
+- **[AI for Developers](https://github.com/aliaksei-ivanou-by/ai-for-developers)** — structured notes and practical materials for AI-assisted software development.
 
 ## Let's connect
 

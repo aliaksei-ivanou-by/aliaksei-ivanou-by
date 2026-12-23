@@ -43,11 +43,11 @@ I particularly enjoy debugging problems that cross boundaries: a UI symptom migh
 
 ## Public projects
 
-Commercial development has largely been on proprietary codebases. These repositories contain independent projects and learning materials:
+These independent projects and exercises show how I work with C++ outside my commercial roles.
 
-- **[Home Accounting](https://github.com/aliaksei-ivanou-by/home-accounting)** — a C++20 desktop application built with FLTK and SQLite for personal finance tracking and analysis.
-- **[Stroustrup Programming](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises)** — C++ practice and exercises based on *Programming: Principles and Practice Using C++*.
-- **[AI for Developers](https://github.com/aliaksei-ivanou-by/ai-for-developers)** — structured notes and practical materials for AI-assisted software development.
+- **[Home Accounting](https://github.com/aliaksei-ivanou-by/home-accounting)** — a desktop application for tracking transactions and comparing balances across currencies, with an FLTK interface and SQLite storage.
+- **[Modern C++ Practice](https://github.com/aliaksei-ivanou-by/cpp-practice)** — standalone examples of C++20 synchronization, parallel algorithms, networking and design patterns.
+- **[Stroustrup C++ Exercises](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises)** — chapter exercises from *Programming: Principles and Practice Using C++*, including graphical examples with FLTK.
 
 ## Let's connect
 

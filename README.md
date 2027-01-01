@@ -15,7 +15,7 @@
   <a href="#engineering-experience">Experience</a>
 </p>
 
-I have **14 years in software engineering and R&D**, including **5 years in commercial C and C++ roles** and **6+ years of C++ practice**. Earlier work spans industrial C++, long-lived C89 production systems and satellite/UAV imaging in MATLAB.
+I have **14 years of experience in software engineering and R&D**. That includes **6+ years working with C and C++**, with **5 years in commercial development**. My earlier work includes industrial C++ software, a long-running C89 production system and satellite and UAV imaging in MATLAB.
 
 ## Public projects
 

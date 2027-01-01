@@ -1,26 +1,57 @@
 <h1 align="center">Aliaksei Ivanou</h1>
 
 <p align="center">
-  <strong>C++ Engineer · Embedded Linux · Qt · SIP/VoIP · Systems Software</strong>
+  <strong>C++ Engineer · Embedded Linux · Qt · SIP/VoIP</strong>
 </p>
 
 <p align="center">
-  I work where application logic meets protocols, operating systems, and real hardware.
+  I build and debug software across application logic, communication protocols and Linux devices.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aliaksei-ivanou-by/">LinkedIn</a> ·
   <a href="mailto:aliaksei.ivanou.by@icloud.com">Email</a> ·
-  <a href="#public-projects">Public projects</a>
+  <a href="#public-projects">Public projects</a> ·
+  <a href="#engineering-experience">Experience</a>
 </p>
+
+## Public projects
+
+Independent projects and exercises, with source code, build instructions and automated checks.
+
+### [Home Accounting](https://github.com/aliaksei-ivanou-by/home-accounting)
+
+**C++17 · FLTK · SQLite · Windows**
+
+A desktop prototype for household transactions. Expense, income and transfer forms use SQLite storage; tests check balances, invalid input and rollback after a failed insert. The application is still incomplete.
+
+[Screenshots](https://github.com/aliaksei-ivanou-by/home-accounting#screenshots) · [Walkthrough](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/Documentation/Tutorial.md) · [Code and tests](https://github.com/aliaksei-ivanou-by/home-accounting/tree/master/Development) · [Build instructions](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/BUILDING.md)
+
+[![Home Accounting build and test](https://github.com/aliaksei-ivanou-by/home-accounting/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/aliaksei-ivanou-by/home-accounting/actions/workflows/ci.yml)
+
+### [C++ Practice](https://github.com/aliaksei-ivanou-by/cpp-practice)
+
+**C++20 · CMake · Linux / Windows**
+
+Standalone examples of concurrency, parallel algorithms, networking and design patterns. Behaviour checks cover sorting results, work distribution, shared-memory exchange and a downloader tested against a local HTTP server. Linux CI includes AddressSanitizer and UndefinedBehaviorSanitizer.
+
+[Examples](https://github.com/aliaksei-ivanou-by/cpp-practice#contents) · [Tests](https://github.com/aliaksei-ivanou-by/cpp-practice/tree/main/tests) · [Build instructions](https://github.com/aliaksei-ivanou-by/cpp-practice#build-and-test)
+
+[![C++ Practice build and test](https://github.com/aliaksei-ivanou-by/cpp-practice/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aliaksei-ivanou-by/cpp-practice/actions/workflows/ci.yml)
+
+### [Stroustrup C++ Exercises](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises)
+
+**C++17 · FLTK · CMake · Linux / Windows**
+
+Personal solutions to *Programming: Principles and Practice Using C++*, second edition. CMake builds console and graphical exercises; selected exercises have behaviour checks, expected compiler diagnostics and GUI startup checks. Most exercises receive build coverage only.
+
+[Chapter index](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises#chapter-index) · [Tests](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/tree/master/tests) · [Build instructions](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises#build-and-test)
+
+[![Stroustrup exercises build and test](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/actions/workflows/ci.yml)
 
 ## About me
 
-I have **14 years in software engineering and R&D**, including **6+ years of C++ practice** and **5 years in commercial C++ roles**. My recent focus is embedded telephony: C++17/Qt software on ARM64 Linux devices, SIP/VoIP behavior, and the tooling needed to configure and maintain real products.
-
-Before that, I worked on long-lived C89 production systems, industrial C++ software, and **7+ years of satellite and UAV image-processing R&D** in MATLAB.
-
-I particularly enjoy debugging problems that cross boundaries: a UI symptom might originate in a SIP state machine, device configuration, a Linux service, or the hardware itself.
+I have **14 years in software engineering and R&D**, including **6+ years of C++ practice** and **5 years in commercial C++ roles**. My recent work includes C++17/Qt telephony on ARM64 Linux devices. Earlier roles covered industrial C++, long-lived C89 production systems and **7+ years of satellite and UAV image-processing R&D** in MATLAB.
 
 ## Engineering experience
 
@@ -41,17 +72,9 @@ I particularly enjoy debugging problems that cross boundaries: a UI symptom migh
 - **Cross-stack work:** C#/.NET, Java, Scala, JavaScript/Node.js, PostgreSQL, SQLite, AWS, Azure
 - **Algorithms and imaging:** MATLAB, image processing, compression, Point Cloud Library (PCL)
 
-## Public projects
-
-These independent projects and exercises show how I work with C++ outside my commercial roles.
-
-- **[Home Accounting](https://github.com/aliaksei-ivanou-by/home-accounting)** — a desktop application for tracking transactions and comparing balances across currencies, with an FLTK interface and SQLite storage.
-- **[Modern C++ Practice](https://github.com/aliaksei-ivanou-by/cpp-practice)** — standalone examples of C++20 synchronization, parallel algorithms, networking and design patterns.
-- **[Stroustrup C++ Exercises](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises)** — chapter exercises from *Programming: Principles and Practice Using C++*, including graphical examples with FLTK.
-
 ## Let's connect
 
-I'm based in Warsaw and interested in **senior C++ engineering roles in Poland**, particularly Embedded Linux, Qt/HMI, SIP/VoIP, and systems engineering. I previously worked here at EPAM Systems Poland.
+I'm interested in **senior C++ engineering roles in Poland**, with **Warsaw as my target location**, particularly Embedded Linux, Qt/HMI, SIP/VoIP and systems engineering. I previously worked in Warsaw at EPAM Systems Poland.
 
 **Languages:** English B2 · Polish A2 · Swedish A2 · Russian and Belarusian (native)
 

@@ -5,6 +5,9 @@
   the language conventions of the file being edited.
 - Preserve source material and unrelated edits. Writing or editing local text
   does not authorize sending messages, publishing, committing or pushing.
+- For profile content, edit `career-record/Profile/README.md` and follow
+  that repository's instructions. The sync workflow copies it to this README.
+  Maintain this repository's checks and contribution instructions here.
 
 ## Writing and editing prose
 

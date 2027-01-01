@@ -42,6 +42,6 @@ Europe/Warsaw. Version updates are grouped into one pull request, with a limit o
 two open version-update pull requests. Updates require review and successful
 checks before merging.
 
-After the workflow is published, verify a real run before making its checks
-required. Branch rules must also accommodate the existing profile publication
-workflow, which pushes the README directly.
+When changing branch rules, verify that the intended checks run on an actual
+pull request. Also verify the profile publication workflow, which pushes the
+README directly.

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  I build and debug software across application logic, communication protocols and Linux devices.
+  My recent work: C++17/Qt on ARM64 Linux, SIP reliability and device provisioning.
 </p>
 
 <p align="center">
@@ -14,6 +14,8 @@
   <a href="#public-projects">Public projects</a> ·
   <a href="#engineering-experience">Experience</a>
 </p>
+
+I have **14 years in software engineering and R&D**, including **5 years in commercial C++ roles** and **6+ years of C++ practice**. Earlier work spans industrial C++, long-lived C89 production systems and satellite/UAV imaging in MATLAB.
 
 ## Public projects
 
@@ -25,7 +27,7 @@ Independent projects and exercises, with source code, build instructions and aut
 
 A desktop prototype for household transactions. Expense, income and transfer forms use SQLite storage; tests check balances, invalid input and rollback after a failed insert. The application is still incomplete.
 
-[Screenshots](https://github.com/aliaksei-ivanou-by/home-accounting#screenshots) · [Walkthrough](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/Documentation/Tutorial.md) · [Code and tests](https://github.com/aliaksei-ivanou-by/home-accounting/tree/master/Development) · [Build instructions](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/BUILDING.md)
+[Screenshots](https://github.com/aliaksei-ivanou-by/home-accounting#screenshots) · [Walkthrough](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/Documentation/Tutorial.md) · [Code](https://github.com/aliaksei-ivanou-by/home-accounting/tree/master/Development) · [Tests](https://github.com/aliaksei-ivanou-by/home-accounting/tree/master/Development/test) · [Build instructions](https://github.com/aliaksei-ivanou-by/home-accounting/blob/master/BUILDING.md)
 
 [![Home Accounting build and test](https://github.com/aliaksei-ivanou-by/home-accounting/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/aliaksei-ivanou-by/home-accounting/actions/workflows/ci.yml)
 
@@ -48,10 +50,6 @@ Personal solutions to *Programming: Principles and Practice Using C++*, second e
 [Chapter index](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises#chapter-index) · [Tests](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/tree/master/tests) · [Build instructions](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises#build-and-test)
 
 [![Stroustrup exercises build and test](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/aliaksei-ivanou-by/stroustrup-cpp-exercises/actions/workflows/ci.yml)
-
-## About me
-
-I have **14 years in software engineering and R&D**, including **6+ years of C++ practice** and **5 years in commercial C++ roles**. My recent work includes C++17/Qt telephony on ARM64 Linux devices. Earlier roles covered industrial C++, long-lived C89 production systems and **7+ years of satellite and UAV image-processing R&D** in MATLAB.
 
 ## Engineering experience
 
